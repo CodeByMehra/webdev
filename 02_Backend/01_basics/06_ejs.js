@@ -1,7 +1,6 @@
 // =========================
 // EJS (Embedded JavaScript) Notes
 // =========================
-
 // 1️⃣ Comments in EJS
 /*
   EJS comment (not rendered in HTML):
