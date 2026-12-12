@@ -9,4 +9,5 @@ btn.addEventListener("click",function(){
 
     img1.src= src2;
     img2.src= src1;
+    
 })
